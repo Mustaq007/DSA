@@ -1,3 +1,5 @@
+
+//Added Some comments to the code for better understanding
 public class SquareOfSortedArray {
 
     public static int[] sortedSquares(int[] nums) {
